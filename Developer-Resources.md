@@ -23,20 +23,4 @@ All game binaries are stored in `/game`, so you'll find the Angband binary under
 
 *TODO*: Screens/file directory stored in `/share` needs clarification
 
-scarefiles and savefiles go in /var/games/game
 
-and of course dumps and prefs go in the user's own directory
-there's some inconsistency between variants about naming the subdirectories for each of these though
-in versions older than 4.0 and variants which forked from them, default pref files are in lib/pref and data files in lib/edit
-and the scores directory is called apex
-since 4.0 pref files are in lib/customize and data files are in lib/gamedata
-and the scores directory is named scores rather than apex
-then a handful of variants also have a /bones directory for player ghosts
-
-### Angband
-
-### PosChengband
-
-### FAangband
-
-### Sil
