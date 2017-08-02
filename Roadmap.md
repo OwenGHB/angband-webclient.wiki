@@ -1,0 +1,24 @@
+The software is fairly stable, functionality is good, and it's even starting to look nice. There are some gaps that still need to be bridged (which will be documented elsewhere), but looking ahead, there are new features to add.
+
+## Playback mode:
+Games played for competition 207 and competition 208 have been recorded, but there is as of yet no playback mode.
+
+On the server side, recordings should be kept in per-game subfolders where character dumps are located, and sent to the client in the files list. The server's respond() will handle a new eventtype 'playback' or such and start ttyplay (or similar).
+
+## Spoiler files:
+Host all the html docs for each game in the public folders, and spoiler files to look up.
+
+## Static pages:
+There should be a site faq and a links page.
+
+## Game wikis:
+Not necessarily a wiki, but any kind of user-editable repository of game info. We could steal the learndb functionality from crawl's sequell instead, for example.
+
+## Tiles support: 
+Offer a seperate display mode interpreting the terminal output to draw to a canvas, providing a basis for tiles support. Attempt to translate on-screen mouse clicks to appropriate keystrokes.
+
+## IRC chat:
+Turn the chatroom into an irc server.
+
+## File browser:
+Have the files tab become a small browser with the ability to expand, collapse and navigate through directories.
