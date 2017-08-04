@@ -22,3 +22,14 @@ Turn the chatroom into an irc server.
 
 ## File browser:
 Have the files tab become a small browser with the ability to expand, collapse and navigate through directories.
+
+## UI for playing from Tablet
+Tablets do not have hardware keyboard so ui should be usable and flexible to be able to play from tablets. 
+
+## Misc additions
+- [ ] attempt to reconnect socket after `close` event with configurable `retry` ammount
+- [ ] new account activation only after email verification
+- [ ] notification if someone starts to spectate your game or stopped spectating your game
+- [ ] small info test saying how many people spectating you now
+- [ ] extract core runtime variables to mongodb, create CRUD (Create, Return, Update, Delete) functions to operate with matches. This will help to recover after possible crash.
+
