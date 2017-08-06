@@ -26,6 +26,12 @@ Have the files tab become a small browser with the ability to expand, collapse a
 ## UI for playing from Tablet
 Tablets do not have hardware keyboard so ui should be usable and flexible to be able to play from tablets. 
 
+## Active Database
+Currently the list of active games, chatlog, and other temporary data is held inside runtime variables. These should instead be represented in a database. Once having done so, we will be able to share a single backend between the angband server in Europe and the roguelikes server in the US, for both sites. It will also be possible to write a terminal frontend to select/watch games for users wanting to play over ssh.
+
+## Standalone client executables
+It should be rather straightforward to compile using electron to untie the site from the browser, freeing up possibilities about playing locally and broadcasting to the site, or using the user's disk space to store game recordings. Later, following work on a touchscreen UI android and iOS builds should be somehow possible.
+
 ## Misc additions
 - [ ] attempt to reconnect socket after `close` event with configurable `retry` ammount
 - [ ] new account activation only after email verification
